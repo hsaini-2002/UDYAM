@@ -1,0 +1,30 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model UdyamRegistration {
+  id              String   @id @default(auto()) @map("_id") @db.ObjectId
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  aadhaarNumber   String   @unique
+  mobileNumber    String
+  otp             String?
+  step1Completed  Boolean  @default(false)
+
+  panNumber       String?
+  businessName    String?
+  businessType    String?
+  dob             DateTime?
+  step2Completed  Boolean  @default(false)
+
+  isCompleted     Boolean  @default(false)
+
+  @@map("udyam_registrations")
+}

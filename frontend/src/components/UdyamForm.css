@@ -1,0 +1,25 @@
+.udyam-form-container { max-width: 800px; margin: 0 auto; padding: 20px; }
+.form-header { text-align: center; margin-bottom: 30px; padding: 20px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #ffffff; border-radius: 10px; }
+.form-header h1 { margin: 0 0 8px 0; font-size: 2.4rem; color: #ffffff; }
+.form-header p { margin: 0; font-size: 1.05rem; color: #e9ecff; }
+
+.form-card { background: #ffffff; border-radius: 12px; padding: 28px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+.step-header { text-align: center; margin-bottom: 22px; }
+.step-header h2 { margin: 0 0 6px 0; color: #2f3542; font-size: 1.6rem; }
+.step-header p { margin: 0; color: #57606a; }
+
+.business-rules-info { background: #f8f9fa; border: 1.5px solid #e9ecef; border-radius: 10px; padding: 16px; margin: 18px 0 0 0; text-align: left; }
+.business-rules-info h4 { margin: 0 0 10px 0; color: #343a40; font-size: 1.05rem; }
+.business-rules-info ul { margin: 0; padding-left: 20px; color: #495057; }
+.business-rules-info li { margin-bottom: 6px; }
+
+.udyam-form { display: flex; flex-direction: column; gap: 18px; }
+.form-actions { display: flex; gap: 12px; justify-content: center; margin-top: 18px; }
+.btn { padding: 12px 24px; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.btn-primary { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; }
+.btn-secondary { background: #6c757d; color: #fff; }
+.message { padding: 12px 16px; border-radius: 8px; }
+.message.success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+.message.error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+
+.form-footer { text-align: center; margin-top: 20px; color: #6c757d; }

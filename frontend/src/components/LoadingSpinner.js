@@ -1,0 +1,1 @@
+import React from "react"; import "./LoadingSpinner.css"; const LoadingSpinner = () => { return ( <div className="loading-container"> <div className="loading-spinner"> <div className="spinner"></div> <div className="loading-text"> <h2>Loading UDYAM Registration Form</h2> <p>Please wait while we load the form schema...</p> </div> </div> </div> ); }; export default LoadingSpinner;
